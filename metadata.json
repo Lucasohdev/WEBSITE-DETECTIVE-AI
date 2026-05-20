@@ -1,0 +1,6 @@
+{
+  "name": "AI Website Guesser",
+  "description": "Guess which secret website the AI bot is exploring! Ask template-based or custom questions within a configured limit, track your stats on the leaderboard, and edit template questions to craft your own strategy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
